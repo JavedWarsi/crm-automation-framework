@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+
+
+<suite parallel="tests" name="Suite">
+  <test thread-count="5" parallel="tests" name="T1">
+    <classes>
+      <class name="test_exe.demo1"/>
+    </classes>
+  </test>
+  
+  <test thread-count="5" parallel="tests" name="T2">
+    <classes>
+      <class name="test_exe.demo2"/>
+    </classes>
+  </test>
+  
+  <test thread-count="5" parallel="tests" name="T3">
+    <classes>
+      <class name="test_exe.demo3"/>
+    </classes>
+  </test>
+  
+  <test thread-count="5" parallel="tests" name="T4">
+    <classes>
+      <class name="test_exe.demo4"/>
+    </classes>
+  </test>
+  
+  
+   <!-- Test -->
+</suite> <!-- Suite -->
